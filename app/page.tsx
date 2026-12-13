@@ -157,9 +157,6 @@ export default function Home() {
                 The build
               </p>
 
-              <h2 className="mt-5 text-4xl font-medium md:text-6xl">
-                Day 3 of 90.
-              </h2>
             </div>
 
             <p className="max-w-md text-zinc-500">
